@@ -1,0 +1,37 @@
+<mat-toolbar color="primary" class="navbar">
+  <div class="nav-container">
+    <a routerLink="/home" class="brand">
+      <span class="brand-text">Haim Pershtein</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="desktop-nav">
+      <a
+        *ngFor="let link of navLinks"
+        mat-button
+        [routerLink]="link.path"
+        routerLinkActive="active"
+        [routerLinkActiveOptions]="{ exact: false }"
+        class="nav-link"
+      >
+        {{ link.label }}
+      </a>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <button mat-icon-button class="mobile-menu-button" [matMenuTriggerFor]="mobileMenu">
+      <mat-icon>menu</mat-icon>
+    </button>
+
+    <mat-menu #mobileMenu="matMenu" class="mobile-nav-menu">
+      <a
+        *ngFor="let link of navLinks"
+        mat-menu-item
+        [routerLink]="link.path"
+        routerLinkActive="active"
+      >
+        {{ link.label }}
+      </a>
+    </mat-menu>
+  </div>
+</mat-toolbar>

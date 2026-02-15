@@ -1,0 +1,39 @@
+[
+  {
+    "category": "Software Development",
+    "skills": [
+      { "name": "Angular", "proficiency": 90, "yearsOfExperience": 3 },
+      { "name": "TypeScript", "proficiency": 85, "yearsOfExperience": 3 },
+      { "name": "JavaScript", "proficiency": 85, "yearsOfExperience": 4 },
+      { "name": "C#", "proficiency": 80, "yearsOfExperience": 3 },
+      { "name": ".NET", "proficiency": 75, "yearsOfExperience": 3 },
+      { "name": "HTML/CSS", "proficiency": 90, "yearsOfExperience": 4 }
+    ]
+  },
+  {
+    "category": "Electrical Engineering",
+    "skills": [
+      { "name": "Circuit Design", "proficiency": 85, "yearsOfExperience": 5 },
+      { "name": "PCB Design", "proficiency": 80, "yearsOfExperience": 4 },
+      { "name": "AutoCAD", "proficiency": 85, "yearsOfExperience": 5 },
+      { "name": "MATLAB", "proficiency": 75, "yearsOfExperience": 4 }
+    ]
+  },
+  {
+    "category": "Aviation Systems",
+    "skills": [
+      { "name": "Avionics", "proficiency": 70, "yearsOfExperience": 2 },
+      { "name": "Flight Systems", "proficiency": 65, "yearsOfExperience": 2 },
+      { "name": "Aviation Standards", "proficiency": 70, "yearsOfExperience": 2 }
+    ]
+  },
+  {
+    "category": "Tools & Technologies",
+    "skills": [
+      { "name": "Git", "proficiency": 85, "yearsOfExperience": 4 },
+      { "name": "Azure", "proficiency": 75, "yearsOfExperience": 2 },
+      { "name": "SQL", "proficiency": 80, "yearsOfExperience": 3 },
+      { "name": "Docker", "proficiency": 70, "yearsOfExperience": 2 }
+    ]
+  }
+]

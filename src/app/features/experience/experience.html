@@ -1,0 +1,96 @@
+<div class="experience-container">
+  <h1 class="page-title">Professional Experience</h1>
+
+  <!-- Aviation Highlight Section -->
+  <mat-card class="aviation-highlight" *ngIf="aviationExperiences.length > 0">
+    <mat-card-header>
+      <mat-icon mat-card-avatar class="aviation-icon">flight</mat-icon>
+      <mat-card-title>Aviation Industry Experience</mat-card-title>
+      <mat-card-subtitle>Specialized expertise in aviation systems and applications</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+      <p>
+        My experience in the aviation industry has given me unique insights into building
+        safety-critical systems and working with complex technical requirements. I understand
+        the importance of reliability, precision, and regulatory compliance in software development.
+      </p>
+    </mat-card-content>
+  </mat-card>
+
+  <!-- Experience Timeline -->
+  <div class="timeline-section">
+    <h2 class="section-title">Work History</h2>
+
+    <mat-accordion class="experience-accordion">
+      <mat-expansion-panel *ngFor="let exp of experiences; let i = index" [expanded]="i === 0">
+        <mat-expansion-panel-header>
+          <mat-panel-title>
+            <div class="panel-title-content">
+              <mat-icon *ngIf="exp.isAviationRelated" class="aviation-badge">flight</mat-icon>
+              <strong>{{ exp.title }}</strong>
+            </div>
+          </mat-panel-title>
+          <mat-panel-description>
+            {{ exp.company }} | {{ exp.period }}
+          </mat-panel-description>
+        </mat-expansion-panel-header>
+
+        <div class="experience-content">
+          <div class="exp-header">
+            <div class="exp-meta">
+              <mat-icon>business</mat-icon>
+              <span>{{ exp.company }}</span>
+            </div>
+            <div class="exp-meta">
+              <mat-icon>location_on</mat-icon>
+              <span>{{ exp.location }}</span>
+            </div>
+            <div class="exp-meta">
+              <mat-icon>calendar_today</mat-icon>
+              <span>{{ exp.period }}</span>
+            </div>
+          </div>
+
+          <mat-divider></mat-divider>
+
+          <div class="exp-description">
+            <h4>Overview</h4>
+            <p>{{ exp.description }}</p>
+          </div>
+
+          <div class="exp-achievements" *ngIf="exp.achievements && exp.achievements.length > 0">
+            <h4>Key Achievements</h4>
+            <ul>
+              <li *ngFor="let achievement of exp.achievements">{{ achievement }}</li>
+            </ul>
+          </div>
+
+          <div class="exp-technologies" *ngIf="exp.technologies && exp.technologies.length > 0">
+            <h4>Technologies Used</h4>
+            <div class="tech-chips">
+              <mat-chip *ngFor="let tech of exp.technologies">{{ tech }}</mat-chip>
+            </div>
+          </div>
+        </div>
+      </mat-expansion-panel>
+    </mat-accordion>
+  </div>
+
+  <!-- Resume Download Section -->
+  <div class="resume-section">
+    <mat-card>
+      <mat-card-content>
+        <div class="resume-content">
+          <div>
+            <h3>Download Full Resume</h3>
+            <p>Get a detailed PDF version of my complete professional experience and qualifications.</p>
+          </div>
+          <button mat-raised-button color="primary" disabled>
+            <mat-icon>download</mat-icon>
+            Download Resume
+          </button>
+        </div>
+      </mat-card-content>
+    </mat-card>
+  </div>
+</div>

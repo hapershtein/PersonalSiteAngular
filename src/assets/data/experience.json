@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Software Developer",
+    "company": "Aviation Tech Company",
+    "location": "City, State",
+    "period": "January 2022 - Present",
+    "description": "Developing software solutions for aviation systems and applications.",
+    "achievements": [
+      "Implemented key features for flight planning systems",
+      "Improved application performance by 30%",
+      "Collaborated with cross-functional teams"
+    ],
+    "technologies": ["Angular", "TypeScript", "C#", ".NET", "Azure"],
+    "isAviationRelated": true
+  },
+  {
+    "title": "Electrical Engineer",
+    "company": "Engineering Firm",
+    "location": "City, State",
+    "period": "June 2019 - December 2021",
+    "description": "Designed and implemented electrical systems for various projects.",
+    "achievements": [
+      "Led electrical design for multiple projects",
+      "Reduced system costs by 15%",
+      "Mentored junior engineers"
+    ],
+    "technologies": ["AutoCAD", "MATLAB", "PLC Programming"],
+    "isAviationRelated": false
+  }
+]

@@ -1,0 +1,56 @@
+/* Import custom Material theme */
+@import './styles/material-theme.scss';
+
+/* Import variables, mixins, and typography */
+@import './styles/variables';
+@import './styles/mixins';
+@import './styles/typography';
+
+/* Global Styles */
+html {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+  background-color: #fafafa;
+  color: rgba(0, 0, 0, 0.87);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Main content wrapper */
+main {
+  min-height: calc(100vh - 64px - 100px); // viewport - navbar - footer
+  padding: 20px;
+}
+
+/* Responsive container */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+
+.mt-2 {
+  margin-top: 16px;
+}
+
+.mb-2 {
+  margin-bottom: 16px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}

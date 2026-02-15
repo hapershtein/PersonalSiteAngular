@@ -1,0 +1,41 @@
+@use '@angular/material' as mat;
+
+// Include the common styles for Angular Material
+@include mat.core();
+
+// Create the Material 3 theme
+$theme: mat.define-theme((
+  color: (
+    theme-type: light,
+    primary: mat.$azure-palette,
+    tertiary: mat.$blue-palette,
+  ),
+  typography: (
+    brand-family: 'Roboto, "Helvetica Neue", sans-serif',
+    plain-family: 'Roboto, "Helvetica Neue", sans-serif',
+  ),
+  density: (
+    scale: 0
+  )
+));
+
+// Include theme styles for core and each component
+@include mat.all-component-themes($theme);
+
+// Custom Material overrides
+.mat-toolbar {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mat-mdc-card {
+  margin-bottom: 16px;
+
+  &.featured {
+    border-left: 4px solid mat.get-theme-color($theme, primary);
+  }
+}
+
+.mat-mdc-raised-button {
+  text-transform: uppercase;
+  font-weight: 500;
+}

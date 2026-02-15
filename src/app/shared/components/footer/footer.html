@@ -1,0 +1,25 @@
+<footer class="footer">
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>Connect With Me</h3>
+      <div class="social-links">
+        <a
+          *ngFor="let link of socialLinks"
+          [href]="link.url"
+          target="_blank"
+          rel="noopener noreferrer"
+          mat-icon-button
+          [attr.aria-label]="link.name"
+          class="social-link"
+        >
+          <mat-icon>{{ link.icon }}</mat-icon>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-section copyright">
+      <p>&copy; {{ currentYear }} Your Name. All rights reserved.</p>
+      <p class="subtitle">Electrical Engineer | Software Developer | Aviation Enthusiast</p>
+    </div>
+  </div>
+</footer>

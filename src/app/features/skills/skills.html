@@ -1,0 +1,80 @@
+<div class="skills-container">
+  <h1 class="page-title">Technical Skills & Expertise</h1>
+
+  <p class="intro-text">
+    My diverse skill set combines electrical engineering fundamentals with modern software
+    development practices, enriched by hands-on experience in aviation systems.
+  </p>
+
+  <!-- Category Filter -->
+  <div class="filter-section">
+    <mat-button-toggle-group
+      name="categoryFilter"
+      [value]="selectedCategory"
+      (change)="filterByCategory($event.value)"
+    >
+      <mat-button-toggle value="all">All Skills</mat-button-toggle>
+      <mat-button-toggle value="Software Development">Software</mat-button-toggle>
+      <mat-button-toggle value="Electrical Engineering">Electrical</mat-button-toggle>
+      <mat-button-toggle value="Aviation Systems">Aviation</mat-button-toggle>
+      <mat-button-toggle value="Tools & Technologies">Tools</mat-button-toggle>
+    </mat-button-toggle-group>
+  </div>
+
+  <!-- Skills Grid -->
+  <div class="skills-grid">
+    <mat-card *ngFor="let group of filteredSkillGroups" class="skill-category-card">
+      <mat-card-header>
+        <mat-card-title>{{ group.category }}</mat-card-title>
+      </mat-card-header>
+
+      <mat-card-content>
+        <div class="skills-list">
+          <div *ngFor="let skill of group.skills" class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">{{ skill.name }}</span>
+              <span class="skill-level">{{ getProficiencyLabel(skill.proficiency) }}</span>
+            </div>
+
+            <mat-progress-bar
+              [value]="skill.proficiency"
+              [color]="getProficiencyColor(skill.proficiency)"
+              mode="determinate"
+            ></mat-progress-bar>
+
+            <div class="skill-meta" *ngIf="skill.yearsOfExperience">
+              <small>{{ skill.yearsOfExperience }} years of experience</small>
+            </div>
+          </div>
+        </div>
+      </mat-card-content>
+    </mat-card>
+  </div>
+
+  <!-- Skills Summary -->
+  <mat-card class="summary-card">
+    <mat-card-header>
+      <mat-card-title>Core Competencies</mat-card-title>
+    </mat-card-header>
+    <mat-card-content>
+      <div class="competencies-grid">
+        <div class="competency">
+          <h4>Full-Stack Development</h4>
+          <p>Building end-to-end web applications with modern frameworks and best practices</p>
+        </div>
+        <div class="competency">
+          <h4>Electrical Systems</h4>
+          <p>Designing and analyzing electrical circuits and embedded systems</p>
+        </div>
+        <div class="competency">
+          <h4>Aviation Domain</h4>
+          <p>Understanding aviation regulations, systems, and industry-specific requirements</p>
+        </div>
+        <div class="competency">
+          <h4>Problem Solving</h4>
+          <p>Analytical thinking and systematic approach to complex technical challenges</p>
+        </div>
+      </div>
+    </mat-card-content>
+  </mat-card>
+</div>

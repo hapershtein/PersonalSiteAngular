@@ -1,0 +1,88 @@
+<div class="home-container">
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <div class="profile-image">
+        <img src="assets/images/profile/profilepic.jpg" alt="Profile" onerror="this.style.display='none'" />
+      </div>
+
+      <div class="hero-text">
+        <h1>Welcome, I'm <span class="highlight">Haim Pershtein</span></h1>
+        <h2 class="subtitle">Electrical Engineer & Software Developer</h2>
+
+        <p class="intro-text">
+          Passionate about creating innovative solutions at the intersection of electrical engineering
+          and software development, with specialized experience in aviation systems.
+        </p>
+
+        <div class="highlights-chips">
+          <mat-chip *ngFor="let highlight of highlights">
+            {{ highlight }}
+          </mat-chip>
+        </div>
+
+        <div class="cta-buttons">
+          <button mat-raised-button color="primary" routerLink="/projects">
+            <mat-icon>work</mat-icon>
+            View Projects
+          </button>
+          <button mat-raised-button routerLink="/contact">
+            <mat-icon>email</mat-icon>
+            Get In Touch
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <mat-card class="about-card">
+      <mat-card-header>
+        <mat-card-title>About Me</mat-card-title>
+      </mat-card-header>
+      <mat-card-content>
+        <p>
+          I'm an Electrical Engineer who transitioned into Software Development, bringing a unique
+          perspective that combines hardware knowledge with modern software practices. My experience
+          in the aviation industry has taught me the importance of precision, reliability, and
+          attention to detail in every project I undertake.
+        </p>
+        <p>
+          With expertise spanning from circuit design to full-stack web development, I thrive on
+          solving complex problems and building systems that make a real impact.
+        </p>
+      </mat-card-content>
+      <mat-card-actions>
+        <button mat-button routerLink="/experience">
+          Learn More About My Experience
+          <mat-icon>arrow_forward</mat-icon>
+        </button>
+      </mat-card-actions>
+    </mat-card>
+  </section>
+
+  <!-- Quick Links Section -->
+  <section class="quick-links-section">
+    <h2 class="section-title">Explore</h2>
+    <div class="quick-links-grid">
+      <mat-card class="quick-link-card" routerLink="/experience">
+        <mat-icon color="primary">work_history</mat-icon>
+        <h3>Experience</h3>
+        <p>View my professional background and work history</p>
+      </mat-card>
+
+      <mat-card class="quick-link-card" routerLink="/skills">
+        <mat-icon color="primary">psychology</mat-icon>
+        <h3>Skills</h3>
+        <p>Explore my technical expertise and capabilities</p>
+      </mat-card>
+
+      <mat-card class="quick-link-card" routerLink="/projects">
+        <mat-icon color="primary">folder_special</mat-icon>
+        <h3>Projects</h3>
+        <p>Browse my portfolio and recent work</p>
+      </mat-card>
+    </div>
+  </section>
+</div>

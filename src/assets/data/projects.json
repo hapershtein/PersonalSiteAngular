@@ -1,0 +1,35 @@
+[
+  {
+    "id": "project-1",
+    "title": "Flight Planning Application",
+    "description": "Web-based application for flight planning and route optimization.",
+    "longDescription": "Developed a comprehensive flight planning application using Angular and .NET, featuring real-time weather integration, route optimization algorithms, and interactive map interfaces.",
+    "technologies": ["Angular", "TypeScript", "C#", ".NET", "Azure", "Leaflet"],
+    "category": "Aviation",
+    "imageUrl": "assets/images/projects/flight-planning.jpg",
+    "demoUrl": "https://example.com/demo",
+    "featured": true
+  },
+  {
+    "id": "project-2",
+    "title": "Electrical System Monitor",
+    "description": "Real-time monitoring system for electrical infrastructure.",
+    "longDescription": "Created a monitoring dashboard for electrical systems with real-time data visualization, alerting capabilities, and historical data analysis.",
+    "technologies": ["Angular", "TypeScript", "SignalR", "SQL Server"],
+    "category": "Engineering",
+    "imageUrl": "assets/images/projects/electrical-monitor.jpg",
+    "githubUrl": "https://github.com/username/project",
+    "featured": true
+  },
+  {
+    "id": "project-3",
+    "title": "PCB Design Automation",
+    "description": "Tool to automate repetitive PCB design tasks.",
+    "longDescription": "Developed automation scripts for PCB design workflows, reducing design time by 40% and improving consistency across projects.",
+    "technologies": ["Python", "AutoCAD API", "Eagle"],
+    "category": "Engineering",
+    "imageUrl": "assets/images/projects/pcb-automation.jpg",
+    "githubUrl": "https://github.com/username/project",
+    "featured": false
+  }
+]
